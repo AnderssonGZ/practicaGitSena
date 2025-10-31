@@ -1,3 +1,3 @@
-Andersson A. Gutierrez Zapata
+Andersson Augusto Gutierrez Zapata ADSO 3231666
 
-Esste es un ajercico practico para comprender y aplicar conceptos intermedios de Git relacionados con el trabajo con ramas, fusiones, manejo de conflictos y repositorios remotos.
+Este es un ejercico practico para comprender y aplicar conceptos intermedios de Git relacionados con el trabajo con ramas, fusiones, manejo de conflictos y repositorios remotos.
